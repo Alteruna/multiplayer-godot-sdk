@@ -1,0 +1,20 @@
+[configuration]
+
+entry_symbol = "alteruna_library_init"
+compatibility_minimum = "4.4"
+reloadable = false
+
+[libraries]
+
+windows.debug.x86_64 = "res://addons/alteruna/bin/windows-x86_64/libalteruna_godot.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "res://addons/alteruna/bin/windows-x86_64/libalteruna_godot.windows.template_release.x86_64.dll"
+linux.debug.x86_64 = "res://addons/alteruna/bin/linux-x86_64/libalteruna_godot.linux.template_debug.x86_64.so"
+linux.release.x86_64 = "res://addons/alteruna/bin/linux-x86_64/libalteruna_godot.linux.template_release.x86_64.so"
+macos.debug.arm64 = "res://addons/alteruna/bin/macos-arm64/libalteruna_godot.macos.template_debug.arm64.dylib"
+macos.release.arm64 = "res://addons/alteruna/bin/macos-arm64/libalteruna_godot.macos.template_release.arm64.dylib"
+
+[dependencies]
+
+windows.x86_64 = { "res://addons/alteruna/bin/windows-x86_64/alteruna_multiplayer.dll": "" }
+linux.x86_64 = { "res://addons/alteruna/bin/linux-x86_64/alteruna_multiplayer.so": "" }
+macos.arm64 = { "res://addons/alteruna/bin/macos-arm64/alteruna_multiplayer.dylib": "" }

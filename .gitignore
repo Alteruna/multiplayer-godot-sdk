@@ -1,0 +1,6 @@
+# Godot
+.godot/
+
+# Binaries: written by the CMake build in au-trinity-lib or by tools/fetch_sdk.py, and committed only on the
+# release branch.
+addons/alteruna/bin/

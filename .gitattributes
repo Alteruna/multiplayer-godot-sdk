@@ -1,0 +1,8 @@
+# The Godot Asset Library installs from the repository archive; keep only the addon in it.
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
+
+*.dll binary
+*.so binary
+*.dylib binary

@@ -1,0 +1,9 @@
+; Godot project for developing and testing the Alteruna Multiplayer addon.
+
+config_version=5
+
+[application]
+
+config/name="Alteruna Multiplayer for Godot"
+run/main_scene="res://examples/hello_world.tscn"
+config/features=PackedStringArray("4.4")
