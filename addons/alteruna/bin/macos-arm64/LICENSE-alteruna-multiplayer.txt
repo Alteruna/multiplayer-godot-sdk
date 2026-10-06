@@ -1,0 +1,8 @@
+Alteruna Multiplayer library
+
+The alteruna_multiplayer.* files in this folder are the Alteruna Multiplayer library.
+
+Copyright (c) 2026 Alteruna. All rights reserved.
+
+The library is not covered by the MIT License of the Godot addon. Its use is governed by the Alteruna Multiplayer
+terms: https://www.alteruna.com/alteruna-multiplayer-sdk-eula
